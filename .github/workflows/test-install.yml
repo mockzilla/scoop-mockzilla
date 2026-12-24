@@ -6,6 +6,9 @@ on:
     paths:
       - 'bucket/**'
 
+permissions:
+  contents: read
+
 jobs:
   install:
     runs-on: windows-latest
