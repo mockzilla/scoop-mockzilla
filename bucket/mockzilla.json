@@ -1,16 +1,16 @@
 {
-    "version": "2.18.0",
+    "version": "2.19.0",
     "description": "Generate API mocks with meaningful responses, configurable latency, error codes and more",
     "homepage": "https://mockzilla.github.io/mockzilla/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.18.0/mockzilla-v2.18.0-windows-amd64.exe#/mockzilla.exe",
-            "hash": "eb44aa64c086d2489c6a7d67db66cfa3bea0c037217de968237f160ee1377bb1"
+            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.19.0/mockzilla-v2.19.0-windows-amd64.exe#/mockzilla.exe",
+            "hash": "3ecfcf675afb7f43f9501cce7717cc68efde7edbf6c38f4adb7de727aaec0a87"
         },
         "arm64": {
-            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.18.0/mockzilla-v2.18.0-windows-arm64.exe#/mockzilla.exe",
-            "hash": "726965030ee1c775089bb69818a882bfd92d2d022e6980b40a2a012e9c47276f"
+            "url": "https://github.com/mockzilla/mockzilla/releases/download/v2.19.0/mockzilla-v2.19.0-windows-arm64.exe#/mockzilla.exe",
+            "hash": "58abbe2359f3ba74e440da1bca421366d0f5da27ad51d2b2f3f51048e55993da"
         }
     },
     "bin": "mockzilla.exe",
